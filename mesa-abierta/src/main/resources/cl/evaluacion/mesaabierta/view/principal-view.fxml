@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.evaluacion.mesaabierta.controller.PrincipalController"
+            stylesheets="@../css/estilos.css"
+            prefWidth="980" prefHeight="620">
+
+    <top>
+        <HBox styleClass="barra-superior" alignment="CENTER_LEFT" spacing="20">
+            <VBox spacing="2" HBox.hgrow="ALWAYS">
+                <Label text="Mesa Abierta — Gestión de Actividades" styleClass="titulo-app"/>
+                <Label text="Torneos y talleres de juegos de mesa" styleClass="subtitulo-app"/>
+            </VBox>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="12">
+            <padding>
+                <Insets top="15" right="20" bottom="15" left="20"/>
+            </padding>
+
+            <!-- Barra de búsqueda (RF3), filtro por tipo (I3) y acciones (RF1, RF4, RF5) -->
+            <HBox spacing="10" alignment="CENTER_LEFT" styleClass="panel-tarjeta">
+                <Label text="Buscar:"/>
+                <TextField fx:id="txtBuscar" promptText="Código (JUE-0001) o nombre del grupo..." prefWidth="260"/>
+
+                <HBox fx:id="boxFiltroTipoI3" spacing="8" alignment="CENTER_LEFT">
+                    <Label text="Tipo:"/>
+                    <ComboBox fx:id="cmbFiltroTipo" prefWidth="140"/>
+                </HBox>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Button text="+ Nueva Actividad" onAction="#onNuevaActividad" styleClass="btn-primario"/>
+                <Button text="Editar" onAction="#onEditarActividad" styleClass="btn-secundario"/>
+                <Button text="Eliminar" onAction="#onEliminarActividad" styleClass="btn-peligro"/>
+            </HBox>
+
+            <!-- Tabla principal (RF2) -->
+            <TableView fx:id="tablaActividades" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colCodigo" text="Código" prefWidth="110"/>
+                    <TableColumn fx:id="colTipo" text="Tipo" prefWidth="100"/>
+                    <TableColumn fx:id="colGrupo" text="Grupo Solicitante" prefWidth="230"/>
+                    <TableColumn fx:id="colDescripcion" text="Descripción" prefWidth="240"/>
+                    <TableColumn fx:id="colEstado" text="Estado" prefWidth="120"/>
+                    <TableColumn fx:id="colValor" text="Valor Calculado" prefWidth="135"/>
+                </columns>
+                <placeholder>
+                    <Label text="No hay actividades registradas que coincidan con el filtro."/>
+                </placeholder>
+            </TableView>
+        </VBox>
+    </center>
+
+    <bottom>
+        <HBox styleClass="barra-mensaje" alignment="CENTER_LEFT">
+            <Label fx:id="lblMensaje" text="Listo."/>
+        </HBox>
+    </bottom>
+</BorderPane>
