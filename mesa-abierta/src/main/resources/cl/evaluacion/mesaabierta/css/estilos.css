@@ -1,0 +1,99 @@
+/* Tema de la aplicación (RF7) */
+
+.root {
+    -fx-font-family: "Segoe UI", system-ui, sans-serif;
+    -fx-background-color: #FAF6F0;
+    -fx-text-fill: #2B2118;
+}
+
+.barra-superior {
+    -fx-background-color: #3E2723FF;
+    -fx-padding: 16 20;
+}
+
+.titulo-app {
+    -fx-text-fill: #FFF8E7;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo-app {
+    -fx-text-fill: #D7CCC8;
+    -fx-font-size: 12px;
+}
+
+.panel-tarjeta {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #D7CCC8;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 14;
+}
+
+.seccion-titulo {
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-text-fill: #4E342E;
+}
+
+.btn-primario {
+    -fx-background-color: #2E7D32;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-padding: 7 14;
+    -fx-background-radius: 4;
+}
+
+.btn-primario:hover {
+    -fx-background-color: #1B5E20;
+}
+
+.btn-secundario {
+    -fx-background-color: #6D4C41;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-padding: 7 14;
+    -fx-background-radius: 4;
+}
+
+.btn-secundario:hover {
+    -fx-background-color: #4E342E;
+}
+
+.btn-peligro {
+    -fx-background-color: #C62828;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-padding: 7 14;
+    -fx-background-radius: 4;
+}
+
+.btn-peligro:hover {
+    -fx-background-color: #8E0000;
+}
+
+.barra-mensaje {
+    -fx-background-color: #EFEBE9;
+    -fx-border-color: #D7CCC8;
+    -fx-padding: 8 12;
+    -fx-font-size: 12px;
+}
+
+.mensaje-error {
+    -fx-text-fill: #B71C1C;
+    -fx-font-weight: bold;
+}
+
+.mensaje-ok {
+    -fx-text-fill: #1B5E20;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #D7CCC8;
+}
+
+.table-row-cell:selected .text {
+    -fx-fill: #2B2118;
+}
