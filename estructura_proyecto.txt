@@ -1,6 +1,7 @@
-Mesa_Abierta_Proyecto/
+﻿Mesa_Abierta_Proyecto/
 ├── MER_relacional_normalizado_Mesa_abierta.pdf
 ├── MER_relacional_normalizado_Mesa_abierta.png
+├── README.md
 ├── estructura_proyecto.txt
 └── mesa-abierta/
     ├── mesa_abierta.sql
