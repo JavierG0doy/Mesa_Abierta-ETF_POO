@@ -1,0 +1,39 @@
+Mesa_Abierta_Proyecto/
+├── MER_relacional_normalizado_Mesa_abierta.pdf
+├── MER_relacional_normalizado_Mesa_abierta.png
+├── estructura_proyecto.txt
+└── mesa-abierta/
+    ├── mesa_abierta.sql
+    ├── pom.xml
+    └── src/main/
+        ├── java/cl/evaluacion/mesaabierta/
+        │   ├── Launcher.java
+        │   ├── App.java
+        │   ├── config/
+        │   │   └── ConexionBD.java
+        │   ├── model/
+        │   │   ├── IValorizable.java
+        │   │   ├── EstadoActividad.java
+        │   │   ├── GrupoSolicitante.java
+        │   │   ├── ActividadMesa.java
+        │   │   ├── Torneo.java
+        │   │   └── Taller.java
+        │   ├── dao/
+        │   │   ├── PersistenciaException.java
+        │   │   ├── GrupoSolicitanteDAO.java
+        │   │   ├── GrupoSolicitanteJdbcDAO.java
+        │   │   ├── ActividadMesaDAO.java
+        │   │   └── ActividadMesaJdbcDAO.java
+        │   ├── repository/
+        │   │   └── ActividadRepository.java
+        │   └── controller/
+        │       ├── PrincipalController.java
+        │       └── FormularioActividadController.java
+        └── resources/
+            ├── database.properties
+            └── cl/evaluacion/mesaabierta/
+                ├── view/
+                │   ├── principal-view.fxml
+                │   └── formulario-actividad-view.fxml
+                └── css/
+                    └── estilos.css
