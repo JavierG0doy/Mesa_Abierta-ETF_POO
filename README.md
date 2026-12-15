@@ -10,3 +10,6 @@ Aplicación de escritorio en Java 21, JavaFX y MySQL para la administración de 
 1. Ejecutar el script 'mesa-abierta/mesa_abierta.sql' en MySQL.
 2. Configurar credenciales en 'mesa-abierta/src/main/resources/database.properties'.
 3. Ejecutar la clase principal 'cl.evaluacion.mesaabierta.Launcher'.
+
+
+Daniel Ugalde & Javier Godoy - ETF_POO | II Semestre 2026
